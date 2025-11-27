@@ -1,0 +1,46 @@
+# Learn more https://docs.github.com/en/get-started/getting-started-with-git/ignoring-files
+
+# dependencies
+node_modules/
+
+# Expo
+.expo/
+dist/
+web-build/
+expo-env.d.ts
+
+# Native
+*.orig.*
+*.jks
+*.p8
+*.p12
+*.key
+*.mobileprovision
+
+# Metro
+.metro-health-check*
+
+# debug
+npm-debug.*
+yarn-debug.*
+yarn-error.*
+
+# macOS
+.DS_Store
+*.pem
+
+# Environment files (DO NOT COMMIT SECRETS)
+.env
+.env.local
+.env.*.local
+.env.*
+*.env
+
+# Exception: Keep example files so other devs know what keys are needed
+!.env.example
+
+# TypeScript
+*.tsbuildinfo
+
+# Vercel
+.vercel
